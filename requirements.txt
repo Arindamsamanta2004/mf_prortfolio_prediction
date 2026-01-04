@@ -1,0 +1,11 @@
+pandas
+numpy
+yfinance
+xgboost
+scikit-learn
+streamlit
+openpyxl
+xlrd
+matplotlib
+scipy
+requests

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project Data
+# Keeping inputs for reproducibility, but ignoring large generated files if desired.
+# defaulting to keep processed_features.csv for checking, but typically we might ignore it.
+# processed_features.csv
+# NAVAll.txt
+# amnov2025repo.xls
+
+# Model
+# keeping model for now
+# xgb_model.pkl
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
